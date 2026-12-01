@@ -331,6 +331,18 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
 
 -->
 ***
+## Du 01/12
+
+=== "CONTENU DE SÉANCE"
+    
+    - Présentations orales des études mécaniques :
+    
+    
+=== "TRAVAIL À FAIRE"
+
+    - **Faire** les études mécaniques extraites du sujet [Métro de Rennes](./SU/Metro_Rennais.pdf){target=_blank}
+
+***
 ## Le 24/11
 
 === "CONTENU DE SÉANCE"
@@ -342,6 +354,7 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
 
     - **Finir** [l'étude du comportement dynamique d'un solide en rotation appliquée au Treuil](./AM/dynamique_rotation/#treuil){target=_blank} ;
     - **Faire** les études mécaniques extraites des sujets [MELODY - dynamique](./SU/MELODY-Dynamique.pdf){target=_blank}, [MELODY - statique](./SU/MELODY-Statique.pdf){target=_blank}, [HOBOT - statique](./SU/HOBOT-statique.pdf){target=_blank} ;
+    
 
 ***
 ## Le 20/11
