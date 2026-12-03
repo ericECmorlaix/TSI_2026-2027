@@ -335,8 +335,11 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
 
 === "CONTENU DE SÉANCE"
     
-    - Présentations orales des études mécaniques :
-    
+    - Présentations orales des études mécaniques du T1 :
+        - [MELODY - statique forces //](./SU/MELODY-Statique.pdf){target=_blank} ;
+        - [HOBOT - statique avec frottement](./SU/HOBOT-statique.pdf){target=_blank} ;
+        - [Chargeur - dynamique en translation](./AM/dynamique_translation/#chargeur){target=_blank}
+        - [MELODY - dynamique en rotation](./SU/MELODY-Dynamique.pdf){target=_blank} ;
     
 === "TRAVAIL À FAIRE"
 
