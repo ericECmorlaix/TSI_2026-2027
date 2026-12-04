@@ -306,11 +306,15 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
 
      - **Se préparer** pour une évaluation sur la chaine d'acquisition de l'information et le comportement dynamique d'un solide ;
      - **Faire** le [TD de démystification de l'énergie libre](./AM/FREE_ENERGIE.pdf) -> ==Remmettre un compte rendu au format MarkDown `.md` ou `.ipynb` ou `.pdf` en utilisant l'application [Typst](https://typst.app/){target="_blank"}== ;  
+
+- **Revoir** la partie traitement de l'information du [Cozmo](./SU/CC_cozmo_bis.pdf){target=_blank} ;    
  
 
+
+-->
 ***
 
-## Du 25/11
+## Du 04/12
 
 === "CONTENU DE SÉANCE"
 
@@ -324,12 +328,9 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
     - **Lire** le cours et faire les exercices concernant [Les capteurs et la chaîne d'acquisition](./CI/Acquisition_Capteurs-Cours-Exercices.pdf){target="_blank"} ressource [Capteur_US-HC-SR04.pdf](./CI/Capteur_US-HC-SR04.pdf){target="_blank"} (Cf [Correction des exercices 1 et 2](./CI/Correction_Capteurs_Ex1&2.md){target="_blank"});
 
 === "TRAVAIL À FAIRE"
-
-    - **Revoir** la partie traitement de l'information du [Cozmo](./SU/CC_cozmo_bis.pdf){target=_blank} ;    
-
+    
     - **Poursuivre** la programmation des objets connectés avec la carte [**QuickPi**](https://amazon.quick-pi.org/){target="_blank"} ;
 
--->
 ***
 ## Du 01/12
 
