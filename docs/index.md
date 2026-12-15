@@ -330,6 +330,8 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
 === "TRAVAIL À FAIRE"
     
     - **Poursuivre** la programmation des objets connectés avec la carte [**QuickPi**](https://amazon.quick-pi.org/){target="_blank"} ;
+    - **Répondre** aux questions 14 à 19 du sujet [EFOIL](./SU/Efoil.pdf){target=_blank} ;
+    - **Répondre** aux questions 22 à 24 du sujet [Métro de Rennes](./SU/Metro_Rennais.pdf){target=_blank} ;
 
 ***
 ## Du 01/12
@@ -344,7 +346,7 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
     
 === "TRAVAIL À FAIRE"
 
-    - **Faire** les études mécaniques extraites du sujet [Métro de Rennes](./SU/Metro_Rennais.pdf){target=_blank}
+    - **Faire** les études mécaniques extraites du sujet [Métro de Rennes](./SU/Metro_Rennais.pdf){target=_blank} ;
 
 ***
 ## Le 24/11
