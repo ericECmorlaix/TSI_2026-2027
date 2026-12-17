@@ -310,7 +310,6 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
 - **Revoir** la partie traitement de l'information du [Cozmo](./SU/CC_cozmo_bis.pdf){target=_blank} ;    
  
 
-
 -->
 ***
 
@@ -332,6 +331,8 @@ Ce site s'adresse au groupe des élèves de terminales du lycée Notre Dame du M
     - **Poursuivre** la programmation des objets connectés avec la carte [**QuickPi**](https://amazon.quick-pi.org/){target="_blank"} ;
     - **Répondre** aux questions 14 à 19 du sujet [EFOIL](./SU/Efoil.pdf){target=_blank} ;
     - **Répondre** aux questions 22 à 24 du sujet [Métro de Rennes](./SU/Metro_Rennais.pdf){target=_blank} ;
+    - **Répondre** aux questions 16 à 22 du sujet [Robot Barman](./SU/Robot_Barman-2022.pdf) ;
+    - **Réviser** en prévision du Bac Blanc : [Cozmo A](./SU/Cozmo_A.pdf){target="_blank"} et [Cozmo B](./SU/Cozmo_B.pdf){target="_blank"} ;
 
 ***
 ## Du 01/12
